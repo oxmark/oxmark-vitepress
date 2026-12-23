@@ -1,6 +1,6 @@
 {
   "name": "vitepress-plugin-oxmark",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Oxmark for VitePress: Shiki-compatible highlighting and Mermaid diagrams rendered to SVG at build time",
   "license": "Apache-2.0",
   "author": "Vincent BATHELIER",
