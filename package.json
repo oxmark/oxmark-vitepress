@@ -1,0 +1,51 @@
+{
+  "name": "vitepress-plugin-oxmark",
+  "version": "0.0.0",
+  "description": "Oxmark for VitePress: Shiki-compatible highlighting and Mermaid diagrams rendered to SVG at build time",
+  "license": "Apache-2.0",
+  "author": "Vincent BATHELIER",
+  "homepage": "https://github.com/oxmark/oxmark-vitepress#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oxmark/oxmark-vitepress.git"
+  },
+  "bugs": "https://github.com/oxmark/oxmark-vitepress/issues",
+  "keywords": [
+    "vitepress",
+    "vitepress-plugin",
+    "markdown",
+    "mermaid",
+    "shiki",
+    "comark"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.mts",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@oxmark/oxmark": "^0.4.0"
+  },
+  "peerDependencies": {
+    "vitepress": "^1.6.0 || ^2.0.0-alpha.21"
+  },
+  "devDependencies": {
+    "@shikijs/langs": "^2.5.0",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2",
+    "vitepress": "^1.6.4"
+  }
+}
